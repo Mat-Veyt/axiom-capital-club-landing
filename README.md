@@ -11,8 +11,40 @@
 
 ---
 
+## Скриншоты
+
+### Главный экран
+
+![Главный экран Axiom Capital Club](images/01-hero-desktop.png)
+
+### Продукты и тарифы
+
+![Продукты и тарифы](images/02-products-desktop.png)
+
+### Результаты и статистика
+
+![Результаты и статистика](images/03-results-desktop.png)
+
+### Финальный CTA
+
+![Финальный призыв к действию](images/04-cta-desktop.png)
+
+### Форма заявки
+
+![Модальная форма заявки](images/05-lead-form.png)
+
+### Мобильная версия
+
+<p align="center">
+  <img src="images/06-mobile-hero.png" alt="Мобильная версия — главный экран" width="320">
+  <img src="images/07-mobile-products.png" alt="Мобильная версия — продукты" width="320">
+</p>
+
+---
+
 ## Содержание
 
+- [Скриншоты](#скриншоты)
 - [Название](#название)
 - [Решаемая задача](#решаемая-задача)
 - [Целевая аудитория](#целевая-аудитория)
@@ -151,6 +183,7 @@ Axiom Capital Club позиционируется как закрытое меж
 ├── lead-form.js                # Заявки, заглушки контактов, отправка в Google Sheets
 ├── google-apps-script/
 │   └── Code.gs                 # Серверный скрипт для записи заявок в таблицу
+├── images/                     # Скриншоты интерфейса для README
 ├── GOOGLE_SHEETS_SETUP.md      # Пошаговое подключение формы к Google Таблице
 └── README.md
 ```
@@ -163,6 +196,7 @@ Axiom Capital Club позиционируется как закрытое меж
 | `lead-form.js` | Настройки endpoint, модальная форма, валидация, toast, заглушки |
 | `legal.html` | Юридические разделы и дисклеймеры |
 | `google-apps-script/Code.gs` | `doPost` для Google Sheets: валидация, honeypot, защита от формул, лист «Заявки» |
+| `images/` | Скриншоты интерфейса для README |
 | `GOOGLE_SHEETS_SETUP.md` | Инструкция по развёртыванию Apps Script и подключению endpoint |
 
 ## Быстрый старт
@@ -213,7 +247,7 @@ script.js
 lead-form.js
 ```
 
-Папку `google-apps-script/`, `GOOGLE_SHEETS_SETUP.md` и `README.md` на хостинг выкладывать не нужно.
+Папку `google-apps-script/`, `GOOGLE_SHEETS_SETUP.md`, `README.md` и `images/` на хостинг выкладывать не нужно.
 
 ## Форма заявки и Google Sheets
 
