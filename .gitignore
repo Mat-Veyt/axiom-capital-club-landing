@@ -1,0 +1,11 @@
+# Исходные материалы, не входящие в репозиторий
+Ref_traidclub.png
+Tradingclub.zip
+*.docx
+
+# Служебные файлы ОС и редакторов
+Thumbs.db
+.DS_Store
+desktop.ini
+.idea/
+.vscode/
